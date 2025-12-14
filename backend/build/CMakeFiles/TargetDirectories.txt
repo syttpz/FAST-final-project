@@ -1,0 +1,3 @@
+D:/Project/FAST final project/backend/build/CMakeFiles/sysmon_backend.dir
+D:/Project/FAST final project/backend/build/CMakeFiles/ALL_BUILD.dir
+D:/Project/FAST final project/backend/build/CMakeFiles/ZERO_CHECK.dir

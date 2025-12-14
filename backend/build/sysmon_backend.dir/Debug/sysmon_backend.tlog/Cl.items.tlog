@@ -1,0 +1,5 @@
+D:\Project\FAST final project\backend\src\main.cpp;D:\Project\FAST final project\backend\build\sysmon_backend.dir\Debug\main.obj
+D:\Project\FAST final project\backend\src\system\CpuMonitor.cpp;D:\Project\FAST final project\backend\build\sysmon_backend.dir\Debug\CpuMonitor.obj
+D:\Project\FAST final project\backend\src\system\MemoryMonitor.cpp;D:\Project\FAST final project\backend\build\sysmon_backend.dir\Debug\MemoryMonitor.obj
+D:\Project\FAST final project\backend\src\system\DiskMonitor.cpp;D:\Project\FAST final project\backend\build\sysmon_backend.dir\Debug\DiskMonitor.obj
+D:\Project\FAST final project\backend\src\system\MonitorManager.cpp;D:\Project\FAST final project\backend\build\sysmon_backend.dir\Debug\MonitorManager.obj

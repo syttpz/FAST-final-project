@@ -1,0 +1,10 @@
+^D:\PROJECT\FAST FINAL PROJECT\BACKEND\BUILD\CMAKEFILES\8D08023C32BAC7EF897604B367B1ED63\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/Project/FAST final project/backend" "-BD:/Project/FAST final project/backend/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/Project/FAST final project/backend/build/sysmon_backend.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
